@@ -1,1 +1,1 @@
-Welcome to the dummy-repo wiki!
+![](https://github.com/vaishnavipm33/dummy-repo/blob/main/DSC_0214.JPG)
